@@ -30,5 +30,4 @@ Requisitos de Instalación
 1.  Clonar el repositorio.
 2.  Abrir el archivo de solución (`.sln`) con Visual Studio 2022.
 3.  Restaurar los paquetes NuGet.
-4.  Ejecutar el script de base de datos incluido en la carpeta `/Database` (si aplica).
-5.  Compilar y ejecutar.
+4.  Compilar y ejecutar.
