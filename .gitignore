@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.mdf
+*.ldf
+*.log

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F9BC7BA2-42C1-4E8F-AB3A-D3FC935F1FEF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Gestion_Academica</RootNamespace>
+    <AssemblyName>Gestion_Academica</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Capa_Controlador\C_Academico.cs" />
+    <Compile Include="Capa_Controlador\C_Actividades.cs" />
+    <Compile Include="Capa_Controlador\C_Estudiante.cs" />
+    <Compile Include="Capa_Controlador\C_Notas.cs" />
+    <Compile Include="Capa_Controlador\C_Usuario.cs" />
+    <Compile Include="Capa_Controlador\Reportes.cs" />
+    <Compile Include="Capa_Modelo\Conexion.cs" />
+    <Compile Include="Capa_Modelo\M_Academico.cs" />
+    <Compile Include="Capa_Modelo\M_Actividades.cs" />
+    <Compile Include="Capa_Modelo\M_Estudiante.cs" />
+    <Compile Include="Capa_Modelo\M_Notas.cs" />
+    <Compile Include="Capa_Modelo\M_Usuario.cs" />
+    <Compile Include="Capa_Vista\Academico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\Academico.Designer.cs">
+      <DependentUpon>Academico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\Boletin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\Boletin.Designer.cs">
+      <DependentUpon>Boletin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\Calificar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\Calificar.Designer.cs">
+      <DependentUpon>Calificar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\Estudiante.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\Estudiante.Designer.cs">
+      <DependentUpon>Estudiante.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\GestionActividades.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\GestionActividades.Designer.cs">
+      <DependentUpon>GestionActividades.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\MenuPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\MenuPrincipal.Designer.cs">
+      <DependentUpon>MenuPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\Notas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\Notas.Designer.cs">
+      <DependentUpon>Notas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\PagInicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\PagInicio.Designer.cs">
+      <DependentUpon>PagInicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\TareasEstudiante.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\TareasEstudiante.Designer.cs">
+      <DependentUpon>TareasEstudiante.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_Vista\Usuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_Vista\Usuarios.Designer.cs">
+      <DependentUpon>Usuarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Capa_Vista\Academico.resx">
+      <DependentUpon>Academico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\Boletin.resx">
+      <DependentUpon>Boletin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\Calificar.resx">
+      <DependentUpon>Calificar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\Estudiante.resx">
+      <DependentUpon>Estudiante.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\GestionActividades.resx">
+      <DependentUpon>GestionActividades.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\MenuPrincipal.resx">
+      <DependentUpon>MenuPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\Notas.resx">
+      <DependentUpon>Notas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\PagInicio.resx">
+      <DependentUpon>PagInicio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\TareasEstudiante.resx">
+      <DependentUpon>TareasEstudiante.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_Vista\Usuarios.resx">
+      <DependentUpon>Usuarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
